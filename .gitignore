@@ -1,0 +1,7 @@
+build/
+*.vcd
+*.o
+*.so
+*.a
+*.swp
+*.log
